@@ -2,6 +2,10 @@
 
 Custom git subcommands.
 
+## How it works
+
+Git automatically searches your PATH for executables named `git-<name>`. When you run `git foo`, git looks for `git-foo` in PATH and executes it. That's it - any `git-<name>` script in PATH becomes `git <name>`.
+
 ## Installation
 
 1. Clone this repo:
