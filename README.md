@@ -40,12 +40,12 @@ $ git branches
 branches
 --------
 main 6 days ago
-  Ohad Rubin • f971a81 • Update sampling checkpoint logic
+  John Doe • f971a81 • Update sampling checkpoint logic
 
 remote branches (origin)
 ------------------------
 origin/feature 1 hour ago
-  Philipp Moritz • ed0bd35 • use dataclasses to avoid validation overhead
+  Jane Smith • ed0bd35 • use dataclasses to avoid validation overhead
 ```
 
 Shows local branches and origin remote branches (excludes upstream).
