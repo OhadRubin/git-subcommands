@@ -1,0 +1,21 @@
+#!/bin/bash
+# List git branches with author, relative time, commit hash, and message
+# Shows local branches, then origin remote branches (excludes upstream)
+# Usage: git branches
+
+set -e
+
+echo "branches"
+echo "--------"
+git for-each-ref --sort=-committerdate \
+    --format='%(refname:short) %(committerdate:relative)
+  %(authorname) • %(objectname:short) • %(subject)
+' refs/heads
+
+echo ""
+echo "remote branches (origin)"
+echo "------------------------"
+git for-each-ref --sort=-committerdate \
+    --format='%(refname:short) %(committerdate:relative)
+  %(authorname) • %(objectname:short) • %(subject)
+' refs/remotes/origin | grep -v "^origin/HEAD"
